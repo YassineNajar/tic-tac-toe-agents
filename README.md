@@ -118,4 +118,4 @@ For questions or feedback, please open an issue on GitHub.
 
 ---
 
-Made with ❤️ and 🤖 AI
+Made with ❤️
